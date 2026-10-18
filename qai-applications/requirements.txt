@@ -1,0 +1,26 @@
+# Core dependencies
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pandas>=2.0
+pydantic>=2.0
+rich>=13.0
+typer>=0.9
+
+# Quantum dependencies (optional - install with: pip install -e .[quantum])
+# qiskit>=1.0
+# qiskit-aer>=0.13
+# qiskit-ibm-runtime>=0.20
+# pennylane>=0.33
+# braket-sdk>=1.70
+# azure-quantum>=0.22
+# dwave-ocean-sdk>=6.0
+# ortools>=9.7
+
+# Development dependencies (optional - install with: pip install -e .[dev])
+# pytest>=7.4
+# pytest-cov>=4.1
+# black>=23.0
+# ruff>=0.1
+# mypy>=1.5
+# pre-commit>=3.5

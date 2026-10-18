@@ -1,0 +1,2 @@
+[console_scripts]
+qai-benchmark = qai_benchmark.cli.main:main

@@ -290,7 +290,7 @@ class QAOAIBMSolver(BaseSolver):
             )
         
         # Conectar ao serviço
-        service = QiskitRuntimeService(channel="ibm_quantum", token=creds["token"])
+        service = QiskitRuntimeService(channel="ibm_quantum_platform", token=creds["token"])
         
         # Selecionar backend
         backend_name = self.config.parameters.get("backend", "ibm_brisbane")

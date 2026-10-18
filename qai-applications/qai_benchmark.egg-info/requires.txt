@@ -23,7 +23,13 @@ qiskit>=1.0
 qiskit-aer>=0.13
 qiskit-ibm-runtime>=0.20
 pennylane>=0.33
-braket-sdk>=1.70
 azure-quantum>=0.22
 dwave-ocean-sdk>=6.0
 ortools>=9.7
+
+[quantum-all]
+quantum
+quantum-aws
+
+[quantum-aws]
+braket-sdk>=1.70

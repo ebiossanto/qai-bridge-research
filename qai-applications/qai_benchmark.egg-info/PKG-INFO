@@ -27,10 +27,14 @@ Requires-Dist: qiskit>=1.0; extra == "quantum"
 Requires-Dist: qiskit-aer>=0.13; extra == "quantum"
 Requires-Dist: qiskit-ibm-runtime>=0.20; extra == "quantum"
 Requires-Dist: pennylane>=0.33; extra == "quantum"
-Requires-Dist: braket-sdk>=1.70; extra == "quantum"
 Requires-Dist: azure-quantum>=0.22; extra == "quantum"
 Requires-Dist: dwave-ocean-sdk>=6.0; extra == "quantum"
 Requires-Dist: ortools>=9.7; extra == "quantum"
+Provides-Extra: quantum-aws
+Requires-Dist: braket-sdk>=1.70; extra == "quantum-aws"
+Provides-Extra: quantum-all
+Requires-Dist: quantum; extra == "quantum-all"
+Requires-Dist: quantum-aws; extra == "quantum-all"
 Provides-Extra: dev
 Requires-Dist: pytest>=7.4; extra == "dev"
 Requires-Dist: pytest-cov>=4.1; extra == "dev"
